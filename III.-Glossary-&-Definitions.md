@@ -20,5 +20,7 @@ Update-Function | The update is a function in Unity that is called for every fra
 Acronym | Meaning
 -- | --
 API | Application Programming Interface
+CPU | Central Processing Unit 
+GPU | Graphics Processing Unit 
 JSON | JavaScript Object Notation
 </div></b>
