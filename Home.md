@@ -2,14 +2,13 @@
 
 ## 1. Welcome Message 
 
-Welcome to the User Manual for the World Space Unity Game. Were glad you're here as a new user and hope you have a great experience with the game and can make a difference in our environment. 
-
+Welcome to the User Manual for the World Space Unity Game. We're glad you're here as a new user and hope you have a great experience with the game and can make a difference in our environment. 
 
 ***
 
 # Overview
 
-Our Unity Game application is designed to provide you with an interactive ecosystem that you will get to watch grow and develop as you reduce your environmental footprint. With our easy to use UI you can see the amount of species active in your ecosystem, your overall level and XP, Currency, and the overall state of your ecosystem. 
+Our Unity Game application is designed to provide you with an interactive ecosystem that you will get to watch grow and develop as you reduce your environmental footprint, which is updated based on your consumption which is being tracked and recorded. With our easy to use UI you can see the amount of species active in your ecosystem, your overall level and XP, Currency, and the overall state of your ecosystem. 
 
 # Manual Purpose 
 
