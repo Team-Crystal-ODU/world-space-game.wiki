@@ -16,6 +16,7 @@ To open a project in Unity you'll first need to grab all the unity files off Git
 Now that were inside the Unity game engine we can launch the game 
 
 1. Launching the game is very simple, once loaded into the Unity engine your screen should look like the screenshot above. 
-2. All you have to do is click the play button that I've circled 
-3. That's it enjoy the World Space Unity Game
+2. All you have to do is click the play button that I've circled.
+3. Once that button is clicked, a randomly generated world will pop up and would update based on the monitored wattage and ppm from the API.
+4. That's it enjoy the World Space Unity Game
 
